@@ -28,6 +28,21 @@ La cartella di lavoro originale contiene diversi tipi di materiali. Per un portf
 - `Statistics_PULITO.csv`: tabella di dati statistici ripulita.
 - `wordlist_*.xlsx` e `wordli_*.xlsx`: liste di frequenza e risultati lessicali per variabili e sottocorpora.
 
+##Legenda dei registri fittizi
+
+| Gruppo | Registro fittizio | Testata giornalistica |
+|---|---|---|
+| Broadsheet | `News_reportage` | The Guardian |
+| Broadsheet | `News_editorials` | I |
+| Broadsheet | `News_reviews` | The Independent |
+| Broadsheet | `Religion` | The Times |
+| Broadsheet | `Skill` | The Daily Telegraph |
+| Tabloid | `Popular_lore` | Daily Mirror |
+| Tabloid | `Biography` | Daily Star |
+| Tabloid | `Misc_government` | The Sun |
+| Tabloid | `Academic` | Daily Mail |
+| Tabloid | `Fiction_general` | Daily Express
+
 ## Collaborazione
 
 Progetto svolto in collaborazione con Elisa Scifo.
@@ -60,6 +75,20 @@ The original working folder contains several types of material. For a portfolio,
 - `Statistics_PULITO.csv`: cleaned statistical data table.
 - `wordlist_*.xlsx` and `wordli_*.xlsx`: frequency lists and lexical results for variables and subcorpora.
 
+##Fictional-register labels
+
+| Group | Fictional register | Newspaper |
+|---|---|---|
+| Broadsheet | `News_reportage` | The Guardian |
+| Broadsheet | `News_editorials` | I |
+| Broadsheet | `News_reviews` | The Independent |
+| Broadsheet | `Religion` | The Times |
+| Broadsheet | `Skill` | The Daily Telegraph |
+| Tabloid | `Popular_lore` | Daily Mirror |
+| Tabloid | `Biography` | Daily Star |
+| Tabloid | `Misc_government` | The Sun |
+| Tabloid | `Academic` | Daily Mail |
+| Tabloid | `Fiction_general` | Daily Express
 
 ## Collaboration
 
