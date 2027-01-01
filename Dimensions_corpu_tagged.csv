@@ -1,0 +1,499 @@
+Filename,Dimension1,Dimension2,Dimension3,Dimension4,Dimension5,Dimension6,Closest Text Type
+BL_A01,-19.58,1.1,6.41,13.37,0.65,-2.33,Learned exposition
+BL_A02,-12.07,-2,1.16,0.59,-0.39,-1.35,General narrative exposition
+BL_A03,-10.44,2.37,3.69,7.9,-1.89,-1.29,General narrative exposition
+BL_A04,-10.44,2.37,3.69,7.9,-1.89,-1.29,General narrative exposition
+BL_A05,-4.68,6.51,2.73,0.94,0.7,0.29,General narrative exposition
+BL_A06,-11.79,7.07,6.38,-0.58,2.41,0.45,General narrative exposition
+BL_A07,-16.09,0.81,6.99,4.34,-0.57,-2.26,Learned exposition
+BL_A08,-18.1,2.15,8.36,1.91,-2.55,-1.08,Learned exposition
+BL_A09,-2.08,0.0199999999999999,2.73,2.63,2.26,0.16,Involved persuasion
+BL_A10,-19.66,1.66,13.54,1.76,-2.2,-2.74,Learned exposition
+BL_A11,-19.58,1.1,6.41,13.37,0.65,-2.33,Learned exposition
+BL_A12,-10.4,5.4,5.15,4.47,-1.3,-1.78,General narrative exposition
+BL_A13,-7.13,1.39,6.22,12.63,-0.29,-0.38,General narrative exposition
+BL_A14,-16.84,-0.19,4.54,-3.95,1.16,-0.14,Learned exposition
+BL_A15,-16.26,2.78,5.93,4.98,1.17,-1.39,Learned exposition
+BL_A16,0.350000000000001,-0.22,1.75,-3.42,-1.75,-1.19,Involved persuasion
+BL_A17,-11.51,0.84,2.77,-0.89,-0.01,0.93,General narrative exposition
+BL_A18,-6.91,-1.82,1.52,-1.39,1.41,-0.31,General narrative exposition
+BL_A19,-5.62,-4.61,8.12,8.79,-2.61,-0.4,Involved persuasion
+BL_A20,-7.74,-1.02,0.74,1.3,-0.47,-1.26,General narrative exposition
+BL_A21,-13.91,2.22,3.62,2.64,-0.11,-2.29,General narrative exposition
+BL_A22,-18.84,-1.3,0.69,-2.53,2.55,-2.38,Learned exposition
+BL_A23,-10.19,3.49,3.75,3.48,-2.4,-0.52,General narrative exposition
+BL_A24,-0.76,3.72,-2.28,4.65,-0.15,-1.62,Imaginative narrative
+BL_A25,0.6,1.81,1.55,1.96,-1.79,-0.53,Involved persuasion
+BL_A26,-0.950000000000001,1.16,1.78,2.26,3.48,1.1,Involved persuasion
+BL_A27,-16.36,2.85,3.76,-2.89,-1.62,-1.63,Learned exposition
+BL_A28,-10.2,0.79,5.17,1.25,-1,-1.48,General narrative exposition
+BL_A29,1.43,5.17,2.69,4.06,-0.95,-0.86,Involved persuasion
+BL_A30,-11.48,3.73,6.05,-0.16,0.25,-0.38,General narrative exposition
+BL_A31,-1.24,3.8,3.6,4.79,0.74,-2.14,Involved persuasion
+BL_A32,3.1,3.95,1.31,4.43,-0.83,-0.07,Involved persuasion
+BL_A33,0.590000000000001,4.58,2.94,3.09,-0.53,-0.29,Involved persuasion
+BL_A34,-8.47,0.96,3.6,0.46,3.34,0.34,General narrative exposition
+BL_A35,-0.46,0.76,2.55,1.42,-1.95,-1.66,Involved persuasion
+BL_A36,-16.33,2.15,5.6,-3.96,0.69,-2.16,Learned exposition
+BL_A37,-19.62,5.26,6.61,2.89,-2.05,-0.0399999999999998,Learned exposition
+BL_A38,-2.91,4.5,5,4.69,-1.52,-0.03,Involved persuasion
+BL_A39,-6.5,-0.0200000000000001,-2.8,2.04,-1.75,0.45,General narrative exposition
+BL_A40,-7.66,1.67,4.26,0.54,-0.29,-2.03,General narrative exposition
+BL_A41,1.64,-0.27,1.52,0.72,-0.47,0.27,Involved persuasion
+BL_A42,2.67,1.74,2.27,5.11,0.96,-2.07,Involved persuasion
+BL_A43,-10.95,4.15,3.79,1.37,2.93,-0.98,General narrative exposition
+BL_A44,-8.53,2.08,1.78,0.08,-0.58,-1.38,General narrative exposition
+BL_A45,-13.68,-0.11,3.63,-0.18,4.5,-1.4,Scientific exposition
+BL_A46,-17.64,6.16,8.55,-1.24,1.03,-0.97,Learned exposition
+BL_A47,-11.04,6.18,4.47,1.48,3.81,-1.52,General narrative exposition
+BL_A48,-6.65,5.53,3.13,-1.29,0.97,0.05,General narrative exposition
+BL_A49,-7.52,2.82,1.9,1.29,0.37,-0.78,General narrative exposition
+BL_A50,-16.89,2.57,3.86,2.45,1.49,-0.17,Learned exposition
+BL_A51,-18.26,-1.55,5.56,-1.15,-1.2,-2.5,Learned exposition
+BL_A52,-8.62,1.08,4.35,3.06,0.78,-1.64,General narrative exposition
+BL_A53,-1.88,2.42,2.57,3.86,5.89,-1.43,Involved persuasion
+BL_A54,-4.21,3.61,1.86,2.43,-0.06,0.5,General narrative exposition
+BL_A55,-12.99,3.87,3.33,-1.09,-0.17,-1.99,General narrative exposition
+BL_A56,-15.78,-1.67,5.74,-1.51,0.33,-1.07,Learned exposition
+BL_A57,-12.76,3.39,3.29,2.68,0.0700000000000001,-1.38,General narrative exposition
+BL_A58,-5.06,1.49,3.49,3.66,1.47,0.08,General narrative exposition
+BL_A59,-18.58,0.14,6.04,2.82,0.0599999999999998,-0.97,Learned exposition
+BL_A60,-8.37,-0.47,-0.94,-0.13,2.81,0.83,General narrative exposition
+BL_A61,-1.88,2.42,2.57,3.86,5.89,-1.43,Involved persuasion
+BL_A62,-16.53,3.09,5.23,-2.64,2.7,-0.14,Learned exposition
+BN01,-5.72,-2.51,-0.75,5.55,-0.66,-1.55,General narrative exposition
+BN02,-9.29,-1.38,1.84,8.65,-0.62,-0.98,General narrative exposition
+BN03,-10.9,-2.43,4.13,2.73,-0.72,-1.23,General narrative exposition
+BN04,-16.84,-4.49,6.98,-1.15,-2.2,-0.19,Learned exposition
+BN05,-14.47,-0.31,3.62,0.59,-0.56,-2.86,General narrative exposition
+BN06,-16.9,0.44,1.23,11.29,-2.36,-1.17,General narrative exposition
+BN07,-11.29,1.07,0.14,5.7,-0.66,-1.28,General narrative exposition
+BN08,-1.72,2.08,6.08,4.73,-1.96,-0.71,Involved persuasion
+BN09,-10.44,-4.15,-0.9,8.68,8.79,-0.88,Scientific exposition
+BN10,-20.94,0.71,5.04,0.8,1.25,-3.5,Learned exposition
+BN11,-5.39,-5.15,1.31,12.34,-2.45,-1.19,Involved persuasion
+BN12,-13.42,0.86,7.02,-0.54,2.96,0.62,Scientific exposition
+BN13,-12.04,2.55,2.91,6.55,-2.89,0.54,General narrative exposition
+BN14,-7.52,6.43,3.84,6.09,2.34,-1.1,General narrative exposition
+BN15,-11.38,3.44,1.35,5.64,-2.37,-2.44,General narrative exposition
+BN16,-13.33,0.14,0.75,5,1.24,-3,General narrative exposition
+BN17,-11.2,0.38,2.05,4.65,0.29,-0.8,General narrative exposition
+BN18,-5.83,4.15,2.57,6.5,0.59,-3.07,General narrative exposition
+BN19,-9.78,5.09,6.14,3.67,-0.32,-2,General narrative exposition
+BN20,-6.36,3.41,0.97,0.95,-0.37,-2.74,General narrative exposition
+BN21,-5.17,1.77,4.68,3.56,-0.21,-0.23,General narrative exposition
+BN22,-16.47,1.19,0.46,-0.19,-0.46,0.87,General narrative exposition
+BN23,-9.02,3.33,2.68,2.84,-0.0999999999999999,-1.17,General narrative exposition
+BN24,4.3,3.43,-2.21,4.63,0.57,-1.05,Imaginative narrative
+BN25,-12.63,3.77,4.23,5.84,0.36,0.0199999999999999,General narrative exposition
+BN26,-17.66,3.67,3.73,3.68,0.69,0.59,Learned exposition
+BN_B001,-17.85,2.06,5.56,-0.81,-0.16,-2.15,Learned exposition
+BN_B002,-14.05,-1.31,3.47,5.41,0.34,-0.29,General narrative exposition
+BN_B003,-13.45,6.61,1.85,9.77,-1.17,-3.5,General narrative exposition
+BN_B004,-7.73,7.5,1.97,6.76,2.76,-0.83,General narrative exposition
+BN_B005,-3.91,-3.44,1.59,6.33,2.2,-1.01,Involved persuasion
+BN_B006,-11.75,12.8,11.19,-2.57,1.4,-0.43,General narrative exposition
+BN_B007,-12.76,-6.97,1.93,10.28,-3.92,-3.5,General narrative exposition
+BN_B008,-11.62,2.45,4.94,3.64,-2.53,-1.34,General narrative exposition
+BN_B009,-5.82,0.03,5.59,7.83,-1.26,0.21,General narrative exposition
+BN_B010,-14.25,1.06,8.95,2.41,-2.79,-2.62,Learned exposition
+BN_B011,-14.25,1.06,8.95,2.41,-2.79,-2.62,Learned exposition
+BN_B012,-10.99,1.49,6.06,12,-2.64,-3.5,General narrative exposition
+BN_B013,-15.92,1.8,3.06,4.93,-2.12,-2.57,General narrative exposition
+BN_B014,-10.81,2.47,2.2,-4.51,-3.92,2.02,General narrative exposition
+BN_B015,-10.58,3.71,3.53,0.82,-0.44,0.88,General narrative exposition
+BN_B016,-9.99,2.56,3.3,3.12,0.26,0.26,General narrative exposition
+BN_B017,-15.01,3.05,3.47,2.21,1.1,-0.88,General narrative exposition
+BN_B018,-19.36,0.76,6.35,4.2,-0.75,-2.62,Learned exposition
+BN_B019,-6.03,1.15,4.47,5.88,-2.92,1.64,General narrative exposition
+BN_B020,-5.94,3.06,3.57,-0.89,-3.29,0.1,General narrative exposition
+BN_B021,-16.59,1.5,3.06,-4.75,-2.21,-1.45,Learned exposition
+BN_B022,-13.19,3,3.37,5.3,-3.11,-1.11,General narrative exposition
+BN_B023,-7.1,1.44,1.7,8.53,0.11,-1.92,General narrative exposition
+BN_B024,-13.4,3.74,0.71,2.97,0.65,-1.98,General narrative exposition
+BN_B025,-6.63,0.29,-0.7,4.56,-0.82,-1.21,General narrative exposition
+BN_B026,-12.91,-0.0400000000000001,2.13,1.23,-0.26,-1.88,General narrative exposition
+BN_B027,-22.62,3.27,1.29,2.35,4.92,-2.33,Learned exposition
+BN_B028,-6.53,2.55,0.66,3.74,-2.41,-2.9,General narrative exposition
+BN_B029,-8.72,2.36,-0.0999999999999999,3.49,2.6,-0.62,General narrative exposition
+BN_B030,-11.96,-0.37,6.29,-0.78,1.14,0.31,General narrative exposition
+BN_B031,-8.72,-1.11,4.34,1.71,0.25,-0.83,General narrative exposition
+BN_B032,-7.87,-0.27,1.33,6.01,4.36,-1.96,General narrative exposition
+BN_B033,-12.7,4.08,1.39,0.34,-0.51,-1.85,General narrative exposition
+BN_B034,-17.41,2.07,6.09,-0.0699999999999998,0.25,-3,Learned exposition
+BN_B035,-6.54,1.68,8.87,-2.46,2.5,-1.81,General narrative exposition
+BN_B036,-13.52,6.34,3.48,2.28,2.41,-2.21,General narrative exposition
+BN_B037,-15.48,6.09,3.49,2.35,-1.61,-1.59,General narrative exposition
+BN_B038,-21.3,-1.68,4.71,-0.16,0.78,-1.55,Learned exposition
+BN_B039,-23.71,-0.46,2.54,3.87,3.53,-2.78,Learned exposition
+BN_B040,-7.26,1.03,0.56,9.31,-1.18,-0.69,General narrative exposition
+BN_B041,-8.7,1.79,3.01,2.07,-1.16,-1.4,General narrative exposition
+BN_B042,-5.75,6.77,8.84,4.47,-2.89,-0.97,General narrative exposition
+BN_B043,-4.76,2.08,4.55,7,-2.86,-0.53,General narrative exposition
+BN_B044,-16.43,2.04,9.99,-0.71,3.36,0.72,Learned exposition
+BN_B045,-16.99,4.75,6.35,1.88,-1.85,-0.62,Learned exposition
+BN_B046,-10.01,6.36,1.73,7.2,0.38,1.88,General narrative exposition
+BN_B047,-6.56,2.29,3.61,5.04,-1.29,1.28,General narrative exposition
+BN_B048,-6.81,1.99,4.22,5.08,-1.29,1.31,General narrative exposition
+BN_B049,-8.81,4.84,5.06,-2.31,-2.45,-2.02,General narrative exposition
+BN_B050,-20.35,0.06,4.04,-0.97,1.03,-2.5,Learned exposition
+BN_B051,-5.37,8.64,3.56,0.33,0.44,0.91,General narrative exposition
+BN_B052,-8.4,-2.83,3.35,2.34,-0.72,-1.03,General narrative exposition
+BN_B053,-6.32,1.85,6.92,-0.35,3.68,3.22,General narrative exposition
+BN_B054,8.69,-2.41,0.69,6.69,-1.13,0.52,Involved persuasion
+BN_B055,-7.11,1.28,5.36,9.5,2.57,-0.57,General narrative exposition
+BN_B056,-23.26,5.02,1.88,0.9,-1.2,-0.9,Learned exposition
+BN_B057,-2.59,4.52,2.23,2.3,-2.72,-0.29,General narrative exposition
+BN_B058,-8,2.91,-0.13,0.779999999999999,-0.79,-0.81,General narrative exposition
+BN_B059,-9.12,-2.5,2.34,-1,0.73,-1.03,General narrative exposition
+BN_B060,-9.38,-2.45,1.87,-0.88,1.38,-0.97,General narrative exposition
+BN_B061,-16.04,3.04,6.2,6.81,4.15,-0.83,Scientific exposition
+BN_B062,-13.64,4.44,11.12,-1.39,-3.65,-2.64,Learned exposition
+BN_B063,-10.16,6.43,-0.83,-0.66,-0.22,-0.74,General narrative exposition
+BN_B064,-5.74,1.25,4.48,10.47,-0.72,-0.5,General narrative exposition
+BN_B065,2.96,3.6,7.11,-3.54,-0.43,-1.38,Involved persuasion
+BN_B066,-1.92,2.72,7.82,-1.23,1.77,-1.69,General narrative exposition
+BN_B067,-0.62,1.38,6.16,4.87,-3.71,-1.47,Involved persuasion
+BN_B068,-16.5,6.37,3.57,1.67,-3.92,-2.4,General narrative exposition
+BN_B069,-14.94,-0.5,3.22,11.17,0.09,-1.95,General narrative exposition
+BN_B070,-10.41,6.42,6.29,2.45,0.66,-1.7,General narrative exposition
+BN_B071,-9.55,0.61,1.93,8.17,1.43,-2.38,General narrative exposition
+BN_B072,-9.77,9.01,4.32,0.3,-0.08,-2.04,General narrative exposition
+BN_B073,-6.14,3.7,3.91,7.08,-3.03,0.3,General narrative exposition
+BN_B074,-19.5,2.6,5.19,-1.88,0.65,-3.05,Learned exposition
+BN_B075,-7.62,4.03,4.88,4.4,0.37,-0.23,General narrative exposition
+BN_B076,-7.26,4.15,4.03,4.54,0.47,-0.17,General narrative exposition
+BN_B077,-4.69,-1.05,4.27,6.37,-0.16,-1.21,Involved persuasion
+BN_B078,-1.88,3.98,5.57,2.02,-1.46,-1.34,Involved persuasion
+BN_B079,-4.38,-0.58,4.59,0.26,0.53,-0.12,General narrative exposition
+BN_B080,-8.17,3.94,1.1,3.76,0.87,2.19,General narrative exposition
+BN_B081,-9.39,0.15,0.58,1.37,3.08,-0.95,General narrative exposition
+BN_B082,-21.99,1.97,5.12,-4.12,3.8,-3.5,Learned exposition
+BN_B083,-10.03,3.79,4.58,5.43,-2.67,-1.71,General narrative exposition
+BN_B084,-18.69,5.45,4.63,-1.9,2.86,-1.33,Learned exposition
+BN_B085,-7.98,-2.89,2.42,7.26,-0.92,-2.15,General narrative exposition
+BN_B086,-5.73,0.32,3.21,2.93,-0.42,0.05,General narrative exposition
+BN_B087,-8.54,1.73,1.53,-2.15,1.8,-1.62,General narrative exposition
+BN_B088,-23.39,0.52,-2.05,0.15,4.14,-2.74,Learned exposition
+BN_B089,-13.82,2.67,4.75,6.81,1.09,-2.71,General narrative exposition
+BN_B090,-9.68,2.74,-0.82,-1.38,-0.88,-1.98,General narrative exposition
+BN_B091,-20.22,2.8,6.37,0.31,1.35,-1.92,Learned exposition
+BN_B092,-19.86,2.96,5.22,0.62,1.81,-1.92,Learned exposition
+BN_B093,-15.27,-0.23,2.94,0.11,2.32,-2.53,Learned exposition
+BN_B094,-13.34,3.88,5.82,-0.33,3.04,-1.15,General narrative exposition
+BN_B095,-7.18,0.62,4.46,1.45,-2.05,-1.24,General narrative exposition
+BN_B096,-18.46,4.23,5.88,-4.52,2.67,-2.52,Learned exposition
+BN_B097,-13.14,1.78,4.51,7.12,1.02,-1.17,General narrative exposition
+BN_B098,-16.07,1.54,5.69,4.13,-0.02,0,Learned exposition
+BN_B099,-13.9,2.85,4.05,-1.1,2.19,-1.26,General narrative exposition
+BN_B100,-13.42,-1.16,0.29,1.09,1.86,-2.57,General narrative exposition
+BN_B101,-12.5,-0.9,1.42,7.7,-1.52,-2.67,General narrative exposition
+BN_B102,-16.72,2.09,2.83,-0.36,1.24,-1.53,Learned exposition
+BN_B103,-13.48,2.6,1.54,7.92,1.01,-1.92,General narrative exposition
+BN_B104,-21.93,6.01,1.12,-3.28,7.04,-3.5,Learned exposition
+BN_B105,3.72,-0.25,1.92,1.18,-2.65,1.21,Involved persuasion
+BN_B106,-11.21,2.33,4.71,-0.33,1.42,-2.17,General narrative exposition
+BN_B107,-5.54,4.3,1.94,0.89,3.2,0.72,General narrative exposition
+BN_B108,-13.95,3.69,6.93,-2.95,-0.91,-0.1,General narrative exposition
+BN_B109,1.33,-2.63,1.2,3.62,-1.75,2.22,Involved persuasion
+BN_B110,-6.88,5.08,7.13,-1.74,-0.36,-1.92,General narrative exposition
+BN_B111,-17.36,0.67,5.65,-0.0999999999999998,1.43,-3.24,Learned exposition
+BN_B112,-9.56,3.67,2.13,1.31,2.04,-3.08,General narrative exposition
+BN_B113,-0.29,-0.28,0.03,4.15,0.63,-0.69,Involved persuasion
+BN_B114,-0.29,-0.28,0.03,4.15,0.63,-0.69,Involved persuasion
+BN_B115,-9.53,0.35,3.9,-0.19,-0.5,-2.28,General narrative exposition
+BN_B116,4.94,7.07,2.39,2.4,4,2.23,Imaginative narrative
+BN_B117,0.84,5.81,2.82,0.9,-1.02,0.16,Imaginative narrative
+BN_B118,-15.17,5.06,2.12,3.96,3.66,-3.14,General narrative exposition
+BN_B119,-5.75,5.81,3.37,-1.34,4.46,1.67,General narrative exposition
+BN_B120,-21.12,-1.8,6.57,-4.77,1.81,-3.5,Learned exposition
+BN_B121,-18.92,0.66,1.62,-4.65,-2.62,-0.53,Learned exposition
+BN_B122,-5.1,9.33,2.93,-9.27,5.2,-1.45,General narrative exposition
+BN_B123,-13.14,1.78,4.51,7.12,1.02,-1.17,General narrative exposition
+BN_B124,-3.67,6.08,5.35,1.03,0.4,-0.62,General narrative exposition
+BN_B125,-18.82,4.13,0.0599999999999998,1.6,3.89,-2.88,Learned exposition
+BR_A01,-20.67,11.08,4.31,0.359999999999999,-2.35,-1.93,Learned exposition
+BR_A02,-14.2,-0.0599999999999998,5.97,4.3,-1.69,-1.78,General narrative exposition
+BR_A03,-14.08,3.06,2.93,3.46,-1.8,1.24,General narrative exposition
+BR_A04,-10.63,2.48,2.76,5.26,0.21,-1.35,General narrative exposition
+BR_A05,2.07,-0.0700000000000002,2.17,3.71,0.45,-0.48,Involved persuasion
+BR_A06,-11.74,3.1,3.27,10.73,-3.92,0.88,General narrative exposition
+BR_A07,-17.88,-2.11,9.86,-2.85,-1.89,-1.22,Learned exposition
+BR_A08,8.92,2.37,3.13,0.42,-1.8,0.59,Involved persuasion
+BR_A09,-11.53,5.56,4.09,2.7,-0.56,-3.5,General narrative exposition
+BR_A10,-10.87,-2.13,14.36,1.96,-1.92,1.9,Learned exposition
+BR_A11,-3.79,0.75,0.9,-2.4,-1.19,-2.28,General narrative exposition
+BR_A12,-8.54,2.91,1.67,6.59,-1.87,-0.72,General narrative exposition
+BR_A13,-15,4.71,1.53,-1.83,-0.52,-1.38,General narrative exposition
+BR_A14,-14.18,2.43,1.17,7.07,-1.45,-1.63,General narrative exposition
+BR_A15,-21.01,5.81,-0.75,-1.3,-3.59,0.7,Learned exposition
+BR_A16,-10.58,4.87,3,5.48,3.06,-2,General narrative exposition
+BR_A17,-12.3,2.42,2.8,7.48,0.34,-0.95,General narrative exposition
+BR_A18,3.14,4.89,3.12,5.76,-2.72,2.95,Involved persuasion
+BR_A19,-22.15,-3.12,14.51,4.34,6.45,1.17,Learned exposition
+BR_A20,-3.41,3.53,0.8,0.3,-0.0499999999999998,-0.6,General narrative exposition
+BR_A21,-12.89,1.88,2.77,2.05,0.71,0.07,General narrative exposition
+BR_A22,-3.89,4.49,3.65,4.83,1.44,-0.28,General narrative exposition
+BR_A23,-17.52,-1.42,1.93,6.2,0.86,-1.55,Learned exposition
+BR_A24,-3.46,3.03,5.66,4.99,-0.43,3.67,Involved persuasion
+BR_A25,3.63,-0.0599999999999997,-0.0700000000000001,7.27,-0.89,0.0299999999999999,Involved persuasion
+BR_A26,-15.99,-0.23,8.4,6.17,0.56,-1.29,Learned exposition
+BR_A27,-6.24,2.28,4.7,2.48,1.4,0.8,General narrative exposition
+BR_A28,-4.7,3.42,-0.75,4.32,-1.69,0.79,General narrative exposition
+BR_A29,-15.48,3.89,3.69,1.65,4.17,-0.14,General narrative exposition
+BR_A30,-18.35,-0.58,-3.27,8.37,2.84,-1.21,General narrative exposition
+BR_A31,-2.4,2.55,-2.1,5.02,3.05,-0.23,General narrative exposition
+BR_A32,-16.24,4.51,1.47,-0.88,3.93,1.41,General narrative exposition
+BR_A33,1.51,0.62,-0.86,-0.07,2.23,1.69,Involved persuasion
+BR_A34,-4.7,2.88,3.04,-1.6,3.64,-3.28,General narrative exposition
+BR_A35,12.75,6.58,1.51,-1.25,1.76,-1.62,Imaginative narrative
+BR_A36,-4.7,2.88,3.04,-1.6,3.64,-3.28,General narrative exposition
+BR_A37,-16.84,4.91,2.25,-3.55,-0.58,-0.31,General narrative exposition
+BR_A38,-18.32,7.15,3.94,0.57,2.32,-1.07,Learned exposition
+BR_A39,-15.62,1.69,6.06,-0.99,1.79,-0.84,Learned exposition
+BR_A40,-15.5,1.73,6.11,-0.92,1.85,-0.84,Learned exposition
+BR_A41,-6.06,5.4,3.89,6.9,1.5,-0.79,General narrative exposition
+BR_A42,-8.5,2.45,2.04,0.34,0.95,-1.19,General narrative exposition
+BR_A43,2.46,4.6,3.05,6.5,-1.12,-0.03,Involved persuasion
+BR_A44,-19.46,3.94,3.8,5.83,0.61,-3.05,Learned exposition
+BR_A45,-12.03,2.95,3.66,-2.23,0.75,-1.57,General narrative exposition
+BR_B01,-9.31,1.04,1.82,7.2,-1.12,0.24,General narrative exposition
+BR_B02,-16.53,5.94,4.82,5.27,4.56,-1.95,General narrative exposition
+BR_B03,5.45,-0.98,1.83,5.71,-1.59,0.57,Involved persuasion
+BR_B04,-19.23,-0.13,3.95,9.23,-0.8,-3.5,Learned exposition
+BR_B05,-8.4,5.68,0.61,4.98,-2.98,0.57,General narrative exposition
+BR_B06,-4.44,-1.45,8.14,2.54,2.04,-2.83,General narrative exposition
+BR_B07,-6.39,-1.93,3.09,-1.09,13.53,0.66,Scientific exposition
+BR_B08,-8.32,1.3,4.66,6.79,2.22,-1.22,General narrative exposition
+BR_B09,-13.57,2.39,-1.53,6.11,-0.0100000000000001,-2.09,General narrative exposition
+BR_B10,-4.18,3.52,4.48,4.02,-2.32,0.14,General narrative exposition
+BR_B11,-9.05,-0.22,2.25,6.92,-0.0099999999999999,0,General narrative exposition
+BR_B12,0.83,-2.56,9.5,1.31,-3.47,-1.03,Involved persuasion
+BR_B13,-16.15,0.73,0.83,-1.04,1.34,-0.0499999999999999,General narrative exposition
+BR_B14,6.26,0.43,2.2,2.01,-1.84,-1.11,Involved persuasion
+BR_B15,-11.14,-3.11,4.18,6.39,0.64,-0.29,General narrative exposition
+BR_B16,-10.83,0.75,0.87,8.73,-1.28,-2.57,General narrative exposition
+BR_B17,-5.76,-2.14,2.66,6.61,0.14,-0.99,General narrative exposition
+BR_B18,-4.56,-0.31,4.74,1.06,1.5,-1.57,General narrative exposition
+BR_B19,-2.84,3.13,2.25,8.71,-0.36,-0.59,Involved persuasion
+BR_B20,-14.31,3.51,13.67,4.53,1.25,-1.55,Learned exposition
+BR_B21,-7.19,0.7,4.25,5.44,-2.93,-2.36,General narrative exposition
+BR_B22,-13.92,-0.12,0.53,1.38,-1.07,-3.09,General narrative exposition
+BR_B23,-0.6,-0.58,5.2,3.13,-1.48,-0.76,Involved persuasion
+BR_B24,0.44,-1.85,7.9,4.6,-1.66,1.76,Involved persuasion
+BR_B25,-10.18,-2.99,3.42,1.91,-0.17,-0.64,General narrative exposition
+BR_B26,-7.21,3.27,-0.14,5.09,-0.58,0.51,General narrative exposition
+BR_B27,-7.25,2.28,0.56,2.01,1.73,-1.64,General narrative exposition
+BR_B28,-12.44,5.79,1.15,3.13,-2.94,-0.83,General narrative exposition
+BR_B29,-17.8,0.46,5.13,5.52,2.88,-3.04,Learned exposition
+BR_B30,-11.49,0.0599999999999998,3.08,2.6,3.52,-1.59,General narrative exposition
+BR_B31,-3.5,0.26,6.94,1.75,-0.75,0.45,General narrative exposition
+BR_B32,-14.91,-2.22,0.32,-1.63,4.77,-2.23,Scientific exposition
+BR_B33,-6.93,-0.23,5.94,5.38,-1.06,-0.35,General narrative exposition
+BR_B34,-10.02,2.46,1.68,0.66,1.65,-0.38,General narrative exposition
+BR_B35,-5.73,-0.6,3.13,7.88,1.67,0.98,General narrative exposition
+BR_B36,-9.77,1.94,2.14,-2.05,0.81,-1.26,General narrative exposition
+BR_B37,-11.96,0.47,4.4,5.3,1.53,0.93,General narrative exposition
+BR_B38,-15.83,21.22,6.02,5.89,-3.92,-3.5,General narrative exposition
+BR_B39,-11.22,7.86,11.03,0.76,3.19,-1.98,General narrative exposition
+TL_A01,-5.11,2.02,0.94,13.31,0.8,-3.5,Involved persuasion
+TL_A02,-12.7,6.21,-3.41,5.06,6.31,0.0900000000000003,General narrative exposition
+TL_A03,-22.04,1.08,3.55,0.49,-2.68,-1.54,Learned exposition
+TL_A04,-9.55,0.94,5.02,4.54,-1.49,-3.5,General narrative exposition
+TL_A05,-11.64,2.77,2.83,7.85,-1.44,-1.54,General narrative exposition
+TL_A06,-7.39,-3.94,12.96,10.65,-2.39,-0.02,Involved persuasion
+TL_A07,-3.76,0.43,4.69,-4.7,2.67,-1.47,General narrative exposition
+TL_A08,-23.48,-3.65,5.73,0.93,-1.55,-1.62,Learned exposition
+TL_A09,-14.54,1.6,2.71,0.44,-1.88,-2.38,General narrative exposition
+TL_A10,-19.52,-5.63,-0.2,0.460000000000001,-2.55,-1.33,Learned exposition
+TL_A11,-5.97,1.14,3.28,-2.34,-2.94,-1.95,General narrative exposition
+TL_A12,-19.14,0.0100000000000001,1.64,3.82,4.57,-0.4,Learned exposition
+TL_A13,-1.48,6,5.47,-1.89,0.53,-1.69,General narrative exposition
+TL_A14,-6.58,8.24,8.22,-3.27,-2.59,-3.5,General narrative exposition
+TL_A15,-6.33,5.26,3.5,-0.13,-1.43,-0.41,General narrative exposition
+TL_A16,-12.85,2.94,1.86,1.36,1.06,-3.5,General narrative exposition
+TL_A17,-0.33,-1.49,3.76,-3.23,1.4,-0.71,Involved persuasion
+TL_A18,-11.96,3.76,4.19,6.56,-3.92,-3.5,General narrative exposition
+TL_A19,-6.42,-1.46,5.21,5,-2.09,0.07,General narrative exposition
+TL_A20,-14.44,-0.64,0.98,-1.19,-0.99,-3.5,General narrative exposition
+TL_A21,-9.03,-1.66,2.2,3.02,3.21,-0.35,General narrative exposition
+TL_A22,-18.99,4.9,1.67,-1.34,-2.71,-3.5,Learned exposition
+TN_A01,-7.5,7.62,4.68,2.99,8.56,-3.5,General narrative exposition
+TN_A02,-21.02,3.01,7.16,-3.57,-3.92,2.69,Learned exposition
+TN_A03,-27.37,3.62,4.85,-9.27,-0.8,-3.5,Learned exposition
+TN_A04,-21.26,-3.28,-1.43,-5.92,-1.79,-3.5,Learned exposition
+TN_A05,-14.34,7.07,8.7,-0.76,-2.79,1.38,General narrative exposition
+TN_A06,-10.63,6.4,9.01,0.44,-2.99,-0.57,General narrative exposition
+TN_A07,-3.9,4.14,-3.81,-5.54,-0.14,-2,General narrative exposition
+TN_A08,-7.03,-0.97,2.04,3.98,-0.24,-0.97,General narrative exposition
+TN_A09,-12.52,10.97,8.58,1.3,-3.92,-3.5,General narrative exposition
+TN_A10,-11.54,-2.17,1.62,-7.13,10.86,-3.5,Scientific exposition
+TN_A11,-7.27,16.41,-0.35,0.48,4.81,-0.19,General narrative exposition
+TN_A12,-22.51,-1.35,-4.61,-9.27,9.01,-3.5,Scientific exposition
+TN_A13,-7.62,2.09,1.82,-3.07,-0.64,-3.5,General narrative exposition
+TN_A14,-18.83,-2.76,7.05,-7.95,-2.16,-1.34,Learned exposition
+TN_A15,-15.19,0.74,5.91,-2.17,-1.33,-2.53,Learned exposition
+TN_A16,-4.72,2.32,5.86,-2.43,2.28,-1.47,General narrative exposition
+TN_A17,-16.33,3.65,1.16,-2.82,-1.18,-3.5,General narrative exposition
+TN_A18,14.36,-0.6,-1.49,7.73,6.47,-1.16,Involved persuasion
+TN_A19,-3.62,3.89,3.16,5.55,-3.92,0.02,General narrative exposition
+TN_A20,-16.89,-3.12,8.9,-9.27,11.24,-3.5,Scientific exposition
+TR_A01,-19.94,0.54,5.37,5.17,-3.92,-3.5,Learned exposition
+TR_A02,-11.59,0.12,10.92,3.23,-3.92,-3.5,General narrative exposition
+TR_A03,-17.49,-3.27,5.71,1.56,-2.62,-2.81,Learned exposition
+TR_A04,-23.87,0.23,0.500000000000001,-2.77,3.32,-3.5,Learned exposition
+TR_A05,-20.4,-2.09,-5.45,-7.29,-2.24,2.98,Learned exposition
+TR_A06,-4.28,5.28,7.52,4.73,-2.14,-0.69,General narrative exposition
+TR_A07,-19.99,-4.89,2.27,-1.36,3.29,-1.88,Learned exposition
+TR_A08,-5.66,1.68,-1.76,20.96,-3.92,-3.5,Involved persuasion
+TR_A09,-10.05,-1.62,-2.49,3.9,-2.1,0.07,General narrative exposition
+TR_A10,-24.09,2.83,0.46,4.43,-0.65,-3.5,Learned exposition
+TR_A11,-22.45,7.46,6.46,-4.55,-2.73,-3.5,Learned exposition
+TR_A12,-22.64,3.58,-2.6,-9.27,-3.92,-3.5,Learned exposition
+TR_A13,-23.25,-2,2.53,1.53,-2.39,-3.5,Learned exposition
+TR_A14,-21.4,-2.63,2.66,-2.63,-3.92,-3.5,Learned exposition
+TR_A15,-13.15,2.46,4.65,2.55,-1.74,-1.65,General narrative exposition
+TR_A16,-8.16,5.28,3.23,4.89,3.52,-1.16,General narrative exposition
+TR_A17,-11.83,1.87,6.68,4.61,-0.33,-2.57,General narrative exposition
+TR_B01,-7.23,3.13,-1.85,9.08,-1.15,-1.7,General narrative exposition
+TR_B02,-14.18,7.22,0.85,2.61,-0.74,-3.5,General narrative exposition
+TR_B03,-17.89,-0.14,-0.919999999999999,-9.27,-2.45,-3.5,Learned exposition
+TR_B04,-13.56,6.61,6.55,0.58,1.47,-2.12,General narrative exposition
+TR_B05,-17.42,3.54,0.84,9.29,1.99,-1.36,General narrative exposition
+TR_B06,-16.54,0.61,2.2,2.36,-2.64,-2.47,General narrative exposition
+TR_B07,-11.04,7.23,-0.83,1.26,0.85,-1.98,General narrative exposition
+TR_B08,-1.48,-1.13,2.64,1.07,-1.75,-0.95,Involved persuasion
+TR_B09,-7.73,2.91,-2.02,-2.5,-1.9,-2.29,General narrative exposition
+TR_B10,-5.45,3.56,6.74,0.91,1.18,-0.81,General narrative exposition
+TR_B11,-4.38,5.27,0.96,0.53,2.91,0.42,General narrative exposition
+TR_B12,-12.96,6.65,-4.8,-5.68,-2.24,-3.5,General narrative exposition
+TR_B13,-3.14,5.62,4.17,7.78,-0.49,1.05,Involved persuasion
+TR_B14,3.99,0.87,7.23,11.67,-3.12,-1.67,Involved persuasion
+TR_B15,-9.66,7.32,-4.16,-5.56,-2.18,4.43,General narrative exposition
+TR_B16,-3.52,-2.12,-0.64,-3.63,-2.33,-3.5,General narrative exposition
+TR_B17,-0.0299999999999998,4.24,-0.98,-5.13,-3.92,-0.36,Imaginative narrative
+TR_B18,-17.62,3.5,1.77,2.18,3.26,-2.02,Learned exposition
+TR_B19,-10.71,0.95,2.7,-0.0699999999999998,-1.42,-0.4,General narrative exposition
+TR_B20,-23.12,4.76,2.06,3.2,0.29,-2.85,Learned exposition
+TR_B21,-10.86,6.33,3.55,3.54,2.01,-1.08,General narrative exposition
+TR_B22,-12.35,6.42,2.23,6.22,1.3,-3.07,General narrative exposition
+TR_B23,-10.14,1.5,0.72,-0.75,-1.54,-0.91,General narrative exposition
+TR_B24,-18.88,0.34,1.82,-2.91,0.76,-1.4,Learned exposition
+TR_B25,-22.86,-5.93,7.25,-9.27,-0.59,-3.5,Learned exposition
+TR_B26,-11.88,7.16,1.57,1.54,4.07,-0.02,General narrative exposition
+TR_B27,-13.85,8.19,0.22,-3.06,-0.0700000000000001,-1.1,General narrative exposition
+TR_B28,-9.34,-0.21,-5.26,-9.27,13.9,-3.5,Scientific exposition
+TR_B29,-10.83,13.05,1.59,0.25,-3.55,-3.5,General narrative exposition
+TR_B30,14.14,0.87,-0.48,11.76,0.25,0.08,Involved persuasion
+TR_B31,-16.02,1.82,5.16,2.7,1.2,3.55,Learned exposition
+TR_B32,-14.96,7.28,2.01,2.5,0.54,-1.57,General narrative exposition
+TR_B33,22.95,2.05,0.0299999999999998,9.75,-2.5,-0.86,Informational interaction
+TR_B34,-5.83,8.22,3.52,6.08,-0.23,-3.5,General narrative exposition
+TR_B35,-5.61,3.21,0.800000000000001,11.77,-1.76,-3.5,General narrative exposition
+TR_C001,-9.43,-0.75,0.61,7.71,-1.95,-2.45,General narrative exposition
+TR_C002,-2.53,3.82,0.98,1.29,-1.18,-1.05,General narrative exposition
+TR_C003,-8.22,0.92,4.51,-2.09,2.37,-1.96,General narrative exposition
+TR_C004,-12.95,5.13,2.51,0.26,-0.48,0.79,General narrative exposition
+TR_C005,-22.92,2.44,4.93,-3.28,0.14,-3.5,Learned exposition
+TR_C006,-5.12,1.66,-0.73,4.83,-1.08,-0.41,General narrative exposition
+TR_C007,-3.97,-1.5,7.49,7.13,-3.33,-1.04,Involved persuasion
+TR_C008,-5.35,-1.7,8.49,2.21,2.22,1.57,General narrative exposition
+TR_C009,-11.67,-1.5,8.09,9.09,-0.06,-0.23,General narrative exposition
+TR_C010,-4.17,-0.28,6.81,-4.22,-0.57,-2.71,General narrative exposition
+TR_C011,-12.66,4.53,-0.54,-2.51,2.29,0.76,General narrative exposition
+TR_C012,-3.43,-1.76,10.8,1.36,0.22,0.45,Involved persuasion
+TR_C013,-9.04,2.83,4.94,3.35,-2.7,-1.45,General narrative exposition
+TR_C014,-7.9,-0.44,7.76,4.38,2.31,-2.74,General narrative exposition
+TR_C015,-11.86,2.02,4.98,0.47,0.67,-0.64,General narrative exposition
+TR_C016,-3.53,-0.77,5.59,3.46,-1.66533453693773e-016,1.23,Involved persuasion
+TR_C017,-11.05,3.15,7.96,2.08,-3.39,-2.66,General narrative exposition
+TR_C018,-7.67,2.01,6.28,2.16,-2.23,-2.62,General narrative exposition
+TR_C019,-23.67,1.64,3.3,1.44,0.29,-0.91,Learned exposition
+TR_C020,-12.46,1.03,2.02,1.14,-2.07,-1.35,General narrative exposition
+TR_C021,-2.46,2.69,4.01,3.83,1.25,0.31,Involved persuasion
+TR_C022,-15.47,-2.77,3.55,0.99,3.22,-0.95,Learned exposition
+TR_C023,-17.73,2.07,1.21,-0.74,1.03,-2.64,Learned exposition
+TR_C024,-3.69,4.15,4.55,2.71,-2.73,-0.27,General narrative exposition
+TR_C025,0.98,6.74,-0.87,-0.38,-3.59,-0.09,Imaginative narrative
+TR_C026,4.61,-2.12,1.8,-6.65,-3.92,-3.5,Involved persuasion
+TR_C027,9.72,0.940000000000001,1.41,8.66,-3.92,-1.62,Involved persuasion
+TR_C028,-17.03,-1.19,4.41,2.98,-0.96,-0.21,Learned exposition
+TR_C029,-8.37,1.63,0.22,4.52,-0.58,-0.54,General narrative exposition
+TR_C030,-10.29,-2.52,6.93,1.02,0.22,-1.91,General narrative exposition
+TR_C031,-15.04,0.56,7.3,3,0.86,-2.5,Learned exposition
+TR_C032,-8.56,2.6,4.67,3.4,-0.88,-1.47,General narrative exposition
+TR_C033,-17.14,0.3,0.6,4.53,1.01,-2.74,General narrative exposition
+TR_C034,-21.34,1.04,5.42,-2.45,-2.08,-1.93,Learned exposition
+TR_C035,-8.89,-4.72,3.76,0.92,0.63,1.27,General narrative exposition
+TR_C036,4.35,4.09,3.68,1.66,-3.32,1.09,Involved persuasion
+TR_C037,-5.56,2.5,1.68,5.51,-1.48,1.02,General narrative exposition
+TR_C038,-0.24,11.28,6.15,9.11,-3.49,-0.24,Imaginative narrative
+TR_C039,-18.21,1.39,-0.26,10.36,-0.62,-1.05,General narrative exposition
+TR_C040,-15.53,-0.4,5.26,9.11,-2.99,-2.43,General narrative exposition
+TR_C041,-22.1,0.96,4.75,-4.8,0.68,0.38,Learned exposition
+TR_C042,-2.95,6.01,2.48,5.64,-1.34,-0.23,General narrative exposition
+TR_C043,-12.2,12.09,2.95,2.64,-3.92,5.11,General narrative exposition
+TR_C044,-15.7,0.18,5.45,-2.48,2.56,-2.21,Learned exposition
+TR_C045,-4.55,2.9,2.83,6.18,-3.29,-1.27,General narrative exposition
+TR_C046,-16.2,7.37,4.19,-2.58,2.5,-2.24,General narrative exposition
+TR_C047,-3.4,1.26,6.81,0.61,-0.32,-1.26,General narrative exposition
+TR_C048,-11.86,1.87,-0.0499999999999995,0.66,-2.94,-0.5,General narrative exposition
+TR_C049,4.86,14.9,0.44,3.11,-3.92,-1.46,Imaginative narrative
+TR_C050,-4.13,4,1.95,5.48,-2.89,1.72,General narrative exposition
+TR_C051,-22.19,-3.64,7.04,-2.68,0.69,-2.59,Learned exposition
+TR_C052,-14.74,-1.37,0.34,-3.66,1.45,-1.83,General narrative exposition
+TR_C053,-6.73,4.08,2.26,1.1,1.25,0.0700000000000001,General narrative exposition
+TR_C054,-14.25,-0.85,1.48,0.33,-2.89,-0.24,General narrative exposition
+TR_C055,-22.7,-3.76,3.37,-3.17,0.2,-3.5,Learned exposition
+TR_C056,-13.56,1.11,4.43,4.68,1.58,-2.93,General narrative exposition
+TR_C057,-10.14,3.44,3.64,8.97,-1.46,-1.24,General narrative exposition
+TR_C058,-10.3,0.85,2.6,1.32,-1.26,0.05,General narrative exposition
+TR_C059,-12.12,2.59,2.77,4.7,-0.0900000000000003,-1.93,General narrative exposition
+TR_C060,-7.77,1.95,1.33,6.62,0.14,-0.1,General narrative exposition
+TR_C061,13.13,-0.44,5.69,1.71,2.13,-0.35,Involved persuasion
+TR_C062,-8,-2.95,7.74,9.16,-3.11,-0.54,General narrative exposition
+TR_C063,-15.01,-1.74,1.8,0.61,2.45,-2.09,Learned exposition
+TR_C064,-6.21,3.27,4.53,7.01,-2.35,-1.29,General narrative exposition
+TR_C065,-9.62,0.24,-0.69,4.6,-1.16,-0.54,General narrative exposition
+TR_C066,-10.95,-1.02,10.59,1.17,2.67,-1.89,Scientific exposition
+TR_C067,-16.68,4.41,2.55,1.2,0.44,-0.74,General narrative exposition
+TR_C068,-18.12,1,1.36,-0.42,-3.42,-0.55,Learned exposition
+TR_C069,-11.81,-0.65,2.25,2.01,1.13,0.64,General narrative exposition
+TR_C070,-10.19,-1.25,1.53,3.8,1.28,1.69,General narrative exposition
+TR_C071,-6.85,-2.88,9.43,4.84,1.82,-0.57,General narrative exposition
+TR_C072,-7.29,3.79,4.12,1.97,1.25,-0.46,General narrative exposition
+TR_C073,-8.36,-1.25,1.38,0.24,-1.7,-1.52,General narrative exposition
+TR_C074,-15.11,2.77,0.0599999999999996,6.91,2.58,-1.88,General narrative exposition
+TR_C075,-0.36,0.539999999999999,-0.9,5.47,-2.56,-1.14,Involved persuasion
+TR_C076,-16.64,1.58,7.97,-1.46,1.76,-0.1,Learned exposition
+TR_C077,0.43,-1.72,-0.45,3.39,-3.3,-1.29,Involved persuasion
+TR_C078,-13.82,1.53,1.91,4.82,2.14,-0.21,General narrative exposition
+TR_C079,-13.89,4.19,1.7,-2.27,3.45,-1.47,General narrative exposition
+TR_C080,-8.05,1.62,2.67,2.7,4.74,0.24,General narrative exposition
+TR_C081,-3.13,4.88,4.87,-1.69,0.19,-1.53,General narrative exposition
+TR_C082,-4.34,4.64,4.81,6.59,-2.17,-1.5,General narrative exposition
+TR_C083,-11.77,-1.23,-3.78,0.27,-1.28,-0.73,General narrative exposition
+TR_C084,-20.51,-0.21,0.39,-0.78,-2.71,-0.41,Learned exposition
+TR_C085,-2.44,2,0.899999999999999,6.31,2.48,-0.21,Involved persuasion
+TR_C086,-2.34,-0.11,-1.71,0.47,-2.41,-3.5,General narrative exposition
+TR_C087,-13.45,0.56,6.65,-0.23,0.44,0.43,General narrative exposition
+TR_C088,-8.09,-1.94,11.56,-1.83,2.23,0.74,Scientific exposition
+TR_C089,-9.92,3.45,-1.04,-3.59,-1.56,-1.19,General narrative exposition
+TR_C090,4.05,2.17,1.52,6.18,-0.9,-1.69,Involved persuasion
+TR_C091,-20.12,4.62,0.58,-2.61,-0.51,-1.96,Learned exposition
+TR_C092,-8.47,5.37,-4.34,3.31,-1.11,-2.64,General narrative exposition
+TR_C093,-13.07,5.89,-0.34,-4.54,1.13,-2.45,General narrative exposition
+TR_C094,-17.06,-1.11,7.56,2.21,1.26,-2.91,Learned exposition
+TR_C095,-18.53,8.73,7.74,-1.01,-1.43,-2.33,Learned exposition
+TR_C096,-14.52,5.74,-0.04,1.11,-1.72,-1.22,General narrative exposition
+TR_C097,-6.06,5.59,2.73,-0.66,-1.08,1.81,General narrative exposition
+TR_C098,-7.14,-2.64,3.07,3.72,-0.93,-0.45,General narrative exposition
+TR_C099,-14.63,-3.49,11.59,6.45,-3.92,2.04,Learned exposition
+TR_C100,-13.45,0.56,6.65,-0.23,0.44,0.43,General narrative exposition
+TR_C101,0.139999999999999,6.77,0.66,2.41,-1.67,1.29,Imaginative narrative
+TR_C102,-8.09,-1.94,11.56,-1.83,2.23,0.74,Scientific exposition
+TR_C103,-13.33,3.95,8.74,-3.83,0.05,-0.29,Learned exposition
+TR_C104,4.05,2.17,1.52,6.18,-0.9,-1.69,Involved persuasion
+TR_C105,-14.52,5.74,-0.04,1.11,-1.72,-1.22,General narrative exposition
+TR_C106,-8.66,3.24,2.35,2.56,-2.07,-1.85,General narrative exposition
+corpu_tagged,-10.13,2.09,3.38,2.25,0.06,-1.13,General narrative exposition
