@@ -8,7 +8,7 @@ Questo progetto confronta lo stile linguistico di editoriali e articoli di stamp
 
 Il corpus specialistico in lingua inglese comprende 497 articoli, 417.180 token e dieci testate, divise in cinque broadsheet e cinque tabloid. I testi sono stati reperiti tramite LexisNexis, organizzati con Sketch Engine, ripuliti e annotati con metadati. MAT (Multidimensional Analysis Tagger) è stato usato per analizzare le 67 variabili linguistiche e calcolare i punteggi dimensionali. Lancaster Stats Tools è stato usato per la cluster analysis gerarchica, con distanza Manhattan e metodo di Ward. Alcune frequenze sono state controllate anche con Sketch Engine usando query CQL e regular expressions.
 
-La relazione considera cinque dimensioni di Biber. Il clustering separa in larga misura broadsheet e tabloid, ma colloca il Daily Express nel gruppo dei broadsheet. I risultati multidimensionali mostrano differenze più contenute, con gli scarti più evidenti nelle dimensioni 4 e 5. Le verifiche contrastive con Sketch Engine confermano alcune tendenze e ne divergono in altri casi: le differenze tra gruppi vanno quindi interpretate insieme alla variabilità interna e al peso delle singole testate.
+Lo studio considera cinque dimensioni di Biber. Il clustering separa in larga misura broadsheet e tabloid, ma colloca il Daily Express nel gruppo dei broadsheet. I risultati multidimensionali mostrano differenze più contenute, con gli scarti più evidenti nelle dimensioni 4 e 5. Le verifiche contrastive con Sketch Engine confermano alcune tendenze e ne divergono in altri casi: le differenze tra gruppi vanno quindi interpretate insieme alla variabilità interna e al peso delle singole testate.
 
 ## Tecnologie e strumenti
 
@@ -27,11 +27,6 @@ La cartella di lavoro originale contiene diversi tipi di materiali. Per un portf
 - `file_Lancaster_2.xlsx`: dataset preparato per Lancaster Stats Tools.
 - `Statistics_PULITO.csv`: tabella di dati statistici ripulita.
 - `wordlist_*.xlsx` e `wordli_*.xlsx`: liste di frequenza e risultati lessicali per variabili e sottocorpora.
-- `nominalization_sketch.png`: immagine di un’analisi su nominalizzazione in Sketch Engine.
-- `corpus/`: testi e dati di lavoro del corpus.
-- `Relazione_Antonilli-Scifo.pdf` / `.docx`: relazione finale del progetto.
-
-Prima di pubblicare i materiali, verifica i diritti d’uso e le condizioni di licenza. In particolare, gli articoli raccolti tramite LexisNexis possono essere soggetti a restrizioni: evita di caricare i testi originali o un corpus redistribuibile senza autorizzazione. Puoi invece pubblicare il README, il dendrogramma, grafici propri e tabelle aggregate o derivate che non riproducano il testo degli articoli. Non includere i documenti temporanei `~$*.xlsx`.
 
 ## Collaborazione
 
@@ -45,7 +40,7 @@ This project compares the linguistic style of British press editorials and artic
 
 The specialized English-language corpus contains 497 articles, 417,180 tokens, and ten newspapers: five broadsheets and five tabloids. Articles were retrieved through LexisNexis, organized with Sketch Engine, cleaned, and tagged with metadata. MAT (Multidimensional Analysis Tagger) was used to analyze 67 linguistic features and calculate dimension scores. Lancaster Stats Tools was used for hierarchical cluster analysis with Manhattan distance and Ward’s method. Some frequencies were also checked in Sketch Engine using CQL queries and regular expressions.
 
-The report focuses on five of Biber’s dimensions. Clustering largely separates broadsheets from tabloids, while placing the Daily Express in the broadsheet cluster. Multidimensional scores show more limited differences, with the clearest gaps on Dimensions 4 and 5. Contrastive checks in Sketch Engine support some trends and differ on others, so group-level findings should be interpreted alongside within-group variation and the influence of individual newspapers.
+The project focuses on five of Biber’s dimensions. Clustering largely separates broadsheets from tabloids, while placing the Daily Express in the broadsheet cluster. Multidimensional scores show more limited differences, with the clearest gaps on Dimensions 4 and 5. Contrastive checks in Sketch Engine support some trends and differ on others, so group-level findings should be interpreted alongside within-group variation and the influence of individual newspapers.
 
 ## Technologies and tools
 
@@ -64,11 +59,7 @@ The original working folder contains several types of material. For a portfolio,
 - `file_Lancaster_2.xlsx`: dataset prepared for Lancaster Stats Tools.
 - `Statistics_PULITO.csv`: cleaned statistical data table.
 - `wordlist_*.xlsx` and `wordli_*.xlsx`: frequency lists and lexical results for variables and subcorpora.
-- `nominalization_sketch.png`: image of a Sketch Engine nominalization analysis.
-- `corpus/`: corpus texts and working data.
-- `Relazione_Antonilli-Scifo.pdf` / `.docx`: final project report.
 
-Check usage rights and licenses before publishing. In particular, articles retrieved through LexisNexis may be restricted: do not upload the original texts or a redistributable corpus without authorization. You can publish the README, the dendrogram, original figures, and aggregated or derived tables that do not reproduce article text. Exclude temporary `~$*.xlsx` files.
 
 ## Collaboration
 
