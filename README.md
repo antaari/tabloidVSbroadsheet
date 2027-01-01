@@ -28,7 +28,7 @@ La cartella di lavoro originale contiene diversi tipi di materiali. Per un portf
 - `Statistics_PULITO.csv`: tabella di dati statistici ripulita.
 - `wordlist_*.xlsx` e `wordli_*.xlsx`: liste di frequenza e risultati lessicali per variabili e sottocorpora.
 
-##Legenda dei registri fittizi
+## Legenda dei registri fittizi
 
 | Gruppo | Registro fittizio | Testata giornalistica |
 |---|---|---|
@@ -75,7 +75,7 @@ The original working folder contains several types of material. For a portfolio,
 - `Statistics_PULITO.csv`: cleaned statistical data table.
 - `wordlist_*.xlsx` and `wordli_*.xlsx`: frequency lists and lexical results for variables and subcorpora.
 
-##Fictional-register labels
+## Fictional-register labels
 
 | Group | Fictional register | Newspaper |
 |---|---|---|
