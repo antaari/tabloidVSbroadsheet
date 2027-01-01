@@ -25,8 +25,24 @@ La cartella di lavoro originale contiene diversi tipi di materiali. Per un portf
 - `clusters_II.png`: dendrogramma della cluster analysis gerarchica.
 - `DIM2-3_istogrammi.xlsx`: dati e istogrammi relativi alle dimensioni 2 e 3.
 - `file_Lancaster_2.xlsx`: dataset preparato per Lancaster Stats Tools.
+- `medie_FR_gruppo.xlsx - Medie RF.csv`: medie delle frequenze relative delle variabili linguistiche per ciascun gruppo.
 - `Statistics_PULITO.csv`: tabella di dati statistici ripulita.
 - `wordlist_*.xlsx` e `wordli_*.xlsx`: liste di frequenza e risultati lessicali per variabili e sottocorpora.
+
+## Codici delle testate
+
+| Code | Newspaper |
+|---|---|
+| `BN` | I |
+| `BN_B` | The Independent |
+| `BL_A` | The Guardian |
+| `BR_A` | The Times |
+| `BR_B` | The Daily Telegraph |
+| `TN_A` | Daily Star |
+| `TL_A` | Daily Mirror |
+| `TR_A` | The Sun |
+| `TR_B` | Daily Mail |
+| `TR_C` | Daily Express
 
 ## Legenda dei registri fittizi
 
@@ -72,8 +88,24 @@ The original working folder contains several types of material. For a portfolio,
 - `clusters_II.png`: hierarchical clustering dendrogram.
 - `DIM2-3_istogrammi.xlsx`: data and histograms for Dimensions 2 and 3.
 - `file_Lancaster_2.xlsx`: dataset prepared for Lancaster Stats Tools.
+- `medie_FR_gruppo.xlsx - Medie RF.csv`: mean relative frequencies of linguistic features for each group.
 - `Statistics_PULITO.csv`: cleaned statistical data table.
 - `wordlist_*.xlsx` and `wordli_*.xlsx`: frequency lists and lexical results for variables and subcorpora.
+
+## Newspaper codes
+
+| Code | Newspaper |
+|---|---|
+| `BN` | I |
+| `BN_B` | The Independent |
+| `BL_A` | The Guardian |
+| `BR_A` | The Times |
+| `BR_B` | The Daily Telegraph |
+| `TN_A` | Daily Star |
+| `TL_A` | Daily Mirror |
+| `TR_A` | The Sun |
+| `TR_B` | Daily Mail |
+| `TR_C` | Daily Express
 
 ## Fictional-register labels
 
